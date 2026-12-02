@@ -1,49 +1,45 @@
-# The Hard Numbers — community pages
+# The Hard Numbers — Community Truth & Research Library
 
-Static, no build step. Serve the folder (GitHub Pages, Netlify, `python3 -m http.server`).
+Static, zero-build, responsive web platform designed for clear data breakdowns, systemic economic analysis, and philosophical insights without corporate spin.
 
-## Pages (categorised page-by-page)
-| File | Category | Topic |
-|---|---|---|
-| `index.html` | 🧭 Hub | Library landing page, links every topic |
-| `gender-gap.html` | 📊 Demographics & Conflict | The 42 Million Gap — global sex ratio, youth bulge, "bare branches" |
-| `christa-pike.html` | ⚖️ Crime & Justice | Christa Pike survived her execution (CNN, 1 Oct 2026) |
+## Pages (Categorized Page-by-Page)
 
-Shared `style.css` + `script.js` across all pages. Every JS module no-ops if its
-section isn't on the current page, so adding a new topic page is just: copy a page,
-change the content, add a card to `index.html`.
+| File | Category | Topic & Core Philosophical Truth | Sources |
+|---|---|---|---|
+| `index.html` | 🧭 Hub | Central library directory cataloging all topics | Internal Hub |
+| `gender-gap.html` | 📊 Demographics & Conflict | **The 42 Million Gap** — Global sex ratios at birth, youth bulges, "bare branches", and the societal costs of status-starved male populations. | UN Population Division, Pew, Our World in Data |
+| `christa-pike.html` | ⚖️ Crime & Justice | **Christa Pike Execution Breakdown** — Minute-by-minute journalistic dissection of the failed Tennessee execution protocol. | CNN (Dakin Andone & Eric Levenson), TDOC |
+| `gen-z-hypercompetition.html` | 🧬 Generation & Society | **The Rigged Escalator & Gen Z Survival** — Institutional housing buyouts, AI erasing entry-level career rungs, two-tiered legal systems, and the imperative for unconventional, sovereign risk. | YouTube (`JA0XvKTdoH8`) |
+| `elite-coordination.html` | 🏛️ Power & Collective Action | **The 3D Chessboard & Global Class Consciousness** — Mancur Olson’s *Logic of Collective Action*, Elite Capture (Mbembe), the Iron Law of Oligarchy (Michels), and the 30k-heir transfer. | YouTube (`ZzDRSxx3zgY` - Carla) |
+| `the-ai-salt-paradox.html` | ⚡ Technology & Meaning | **The AI Salt Paradox & The 2027 Moat** — When AI turns generic content into salt, human trust, authentic vulnerability, and specific tool utility become the only enduring moat. | YouTube (`oqXOKml_Hjo`, `JVLOCt-lp8I`, `lnwq_q4bGn4`) |
 
-## Before going live — edit the CONFIG block at the top of `script.js`
-| Key | What to paste |
-|---|---|
-| `WHATSAPP_GROUP_LINK` | your public WhatsApp group invite link |
-| `FORM_CONTACT` | Formspree endpoint for name + email + WhatsApp number |
-| `FORM_POST` | Formspree endpoint for "post valuable info" |
-| `FORM_COMMENT` | Formspree endpoint for comments |
-| `FORM_SESSION` | Formspree endpoint for visitor-session tracking |
+---
 
-Until those are filled in the forms run in **demo mode** (fully interactive, nothing sent).
+## 🎨 Interactive Canvases & Simulators
 
-## Features
-Info banners + particle canvas · infographics · visual slides · expandable cards ·
-interactive canvas animations (bare-branches simulator; faltering-heartbeat trace) ·
-post-info form · contact form that reveals the WhatsApp link instantly on submit ·
-like/heart buttons · per-page comment sections · session tracking incl. which pages were
-seen · fully responsive · no UTM tags, no ad pixels.
+1. **Particle Network Canvas (`#fx` on all pages):** Ambient dynamic node visualizer.
+2. **Bare Branches Simulator (`#sim` on `gender-gap.html`):** Real-time demographic surplus vs job availability conflict modeling.
+3. **Faltering Heartbeat Trace (`#pulse` on `christa-pike.html`):** Dynamic waveform modeling the failed dual-dose pentobarbital administration.
+4. **Life Path & Sovereign Risk Simulator (`#pathCanvas` on `gen-z-hypercompetition.html`):** Trajectory model comparing default corporate wage-stagnation against exponential sovereign compounding.
+5. **Collective Action & 3D Chessboard Simulator (`#coordCanvas` on `elite-coordination.html`):** Mancur Olson node simulation of 50-person elite coordination vs fragmented public infighting.
+6. **AI Salt vs Moat Simulator (`#moatCanvas` on `the-ai-salt-paradox.html`):** Particle & aura visualizer contrasting commoditized commodity spam against defensible human trust shields.
 
-## Images
-Stored in `images/`, served locally (no hotlinking). Every image carries a visible
-caption + credit in the page, and a combined credit line in each page's Sources block.
+---
 
-| File | Subject | Credit |
-|---|---|---|
-| `pike-tdoc-photo.webp` | Christa Pike, TDOC inmate photo | Tennessee Dept. of Correction, via BBC News |
-| `pike-court-2007.jpg` | Pike entering Knox County Criminal Court, 4 Dec 2007 | J. Miles Cary / Knoxville News Sentinel / USA TODAY NETWORK via Reuters |
-| `witnesses-presser-ap.jpg` | Media witnesses, Nashville, 30 Sep 2026 (Colleen Slemmer's photo on easel) | Associated Press, via NPR |
-| `witness-podium-lookout.jpg` | Witnessing reporter at the podium | Tennessee Lookout |
-| `riverbend-aerial.png` | Riverbend Maximum Security Institution, Nashville | US Prison Guide |
-| `owid-sex-ratio-birth-2023.png` | Sex ratio at birth, 2023 (world map) | Our World in Data (CC BY) |
-| `pew-sex-ratio-birth.png` | Most male-biased sex ratios at birth, 2000–2020 | Pew Research Center / UN World Population Division |
+## ⚙️ Configuration & Live Deployment
 
-Reproduced for news reporting and commentary. Swap any file out if you need
-different licensing for your deployment.
+Edit the `CONFIG` block at the top of `script.js` to activate backend form handling:
+
+```javascript
+const CONFIG = {
+  WHATSAPP_GROUP_LINK : "https://chat.whatsapp.com/YOUR_INVITE_CODE",
+  FORM_CONTACT : "https://formspree.io/f/YOUR_CONTACT_ID",
+  FORM_POST    : "https://formspree.io/f/YOUR_POST_ID",
+  FORM_COMMENT : "https://formspree.io/f/YOUR_COMMENT_ID",
+  FORM_SESSION : "https://formspree.io/f/YOUR_SESSION_ID"
+};
+```
+
+* **Demo Mode Active by Default:** If endpoints contain placeholder strings, all forms simulate successful submission locally without throwing network errors.
+* **Instant Group Access:** WhatsApp invite links are revealed on-page immediately upon form completion.
+* **Zero Tracking:** No UTM tags, no third-party cookie pixels, no privacy-invasive tracking scripts.
