@@ -224,6 +224,9 @@ input:focus,textarea:focus,select:focus{outline:2px solid var(--blue);border-col
 .libcard .go a{text-decoration:none}
 .libcard.c-demo{background:linear-gradient(160deg,#1b2a52,#161d2c)}
 .libcard.c-just{background:linear-gradient(160deg,#3a1e24,#171d2c);border-color:#50303a}
+.libcard.c-genz{background:linear-gradient(160deg,#152542,#131926);border-color:#2a3b5c}
+.libcard.c-elite{background:linear-gradient(160deg,#311842,#161324);border-color:#4a2b61}
+.libcard.c-aimoat{background:linear-gradient(160deg,#14352b,#111e1c);border-color:#234f40}
 .libcard.soon{border-style:dashed;background:transparent}
 .libcard.solo{max-width:100%}
 .chips{list-style:none;display:flex;flex-wrap:wrap;gap:7px;padding:0;margin:14px 0 0}
